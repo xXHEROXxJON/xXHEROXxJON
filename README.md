@@ -1,11 +1,13 @@
 ## Hi, I'm Jon 👋
 
 ## About me
-- 🔭 I’m currently working on learning DevOps
-- 🌱 I’m currently learning Git and GitHub functions and commands
+- 🔭 I’m currently learning DevOps on NextWork and progressing my knowledge in cloud ops.
+- 🌱 I’m currently practicing Git and GitHub functions and commands.
 - ⚡ Fun fact: I am a big Destiny nerd!!
-- 📫 How to reach me: https://www.linkedin.com/in/jonathon-davila
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/jonathon-davila)
 
 ## Projects
-- git-learning-log (https://github.com/xXHEROXxJON/git-learning-log.git)
-    - My first Git project tracking a learning log
+- **[git-learning-log](https://github.com/xXHEROXxJON/git-learning-log)**
+  - My first Git project tracking my learning log.
+- **[AWS-Create-VPC](https://github.com/xXHEROXxJON/AWS-Create-VPC)**
+  - Built an Amazon VPC with public and private subnets, a dedicated route table, and a custom Network ACL to isolate backend traffic.
