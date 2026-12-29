@@ -7,5 +7,7 @@
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/jonathon-davila)
 
 ## Projects
+- **[git-learning-log](https://github.com/xXHEROXxJON/git-learning-log.git)**
+  - A follow along project for learning Git, GitHub, and other tools within DevOps.
 - **[aws-create-vpc](https://github.com/xXHEROXxJON/aws-create-vpc.git)**
   - Built an Amazon VPC with public and private subnets, a dedicated route table, and a custom Network ACL to isolate backend traffic.
