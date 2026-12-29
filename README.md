@@ -3,7 +3,7 @@
 ## About me
 - 🔭 I’m currently learning DevOps on NextWork and progressing my knowledge in cloud ops.
 - 🌱 I’m currently practicing Git and GitHub functions and commands.
-- ⚡ Fun fact: I am a big Destiny nerd!!
+- ⚡ Fun fact: I am a big Destiny nerd!! I main a Hunter subclasss!
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/jonathon-davila)
 
 ## Projects
